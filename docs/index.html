@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halo - Adventure Safety Companion</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .tagline {
+            font-size: 1.5em;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        .content {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            margin: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .feature {
+            text-align: center;
+            padding: 20px;
+        }
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+            margin-top: 40px;
+        }
+        .footer-links {
+            margin-top: 20px;
+        }
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            opacity: 0.9;
+        }
+        .footer-links a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            .tagline {
+                font-size: 1.2em;
+            }
+            .content {
+                padding: 20px;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛡️ Halo</h1>
+            <p class="tagline">Your Invisible Safety Companion for Every Adventure</p>
+            <div class="links">
+                <a href="#" class="btn">Download on the App Store</a>
+            </div>
+        </header>
+
+        <div class="content">
+            <h2 style="text-align: center; color: #667eea; margin-bottom: 30px;">Stay Safe on Every Adventure</h2>
+            <p style="text-align: center; font-size: 1.1em; margin-bottom: 40px;">
+                Halo uses advanced fall detection and real-time GPS tracking to protect you during outdoor activities. 
+                If something goes wrong, your emergency contacts are instantly notified with your exact location.
+            </p>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">📍</div>
+                    <h3>Real-Time Tracking</h3>
+                    <p>Continuous GPS monitoring with automatic location updates every 5 minutes</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🚨</div>
+                    <h3>Fall Detection</h3>
+                    <p>Automatic detection of hard impacts and unusual inactivity using device sensors</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>Emergency Countdown</h3>
+                    <p>30-second countdown gives you time to cancel false alarms before alerts are sent</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📧</div>
+                    <h3>Instant Alerts</h3>
+                    <p>Your emergency contacts receive email notifications with your GPS coordinates</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌙</div>
+                    <h3>Background Monitoring</h3>
+                    <p>Works even when your screen is off or you're using other apps</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Privacy First</h3>
+                    <p>Your location is only tracked during active routes and shared only with your contacts</p>
+                </div>
+            </div>
+
+            <h2 style="color: #667eea; margin-top: 50px; margin-bottom: 20px;">How It Works</h2>
+            <ol style="font-size: 1.1em; line-height: 2;">
+                <li>Add your trusted emergency contacts</li>
+                <li>Start a route when beginning your outdoor activity</li>
+                <li>Halo monitors your movement and location automatically</li>
+                <li>If a fall or inactivity is detected, you have 30 seconds to cancel</li>
+                <li>If not cancelled, your contacts receive your location via email</li>
+                <li>End your route when you're safely back</li>
+            </ol>
+
+            <h2 style="color: #667eea; margin-top: 50px; margin-bottom: 20px;">Perfect For</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin: 30px 0;">
+                <span style="background: #f0f0f0; padding: 10px 20px; border-radius: 20px;">🥾 Hikers</span>
+                <span style="background: #f0f0f0; padding: 10px 20px; border-radius: 20px;">🏃 Trail Runners</span>
+                <span style="background: #f0f0f0; padding: 10px 20px; border-radius: 20px;">🚴 Cyclists</span>
+                <span style="background: #f0f0f0; padding: 10px 20px; border-radius: 20px;">🧗 Climbers</span>
+                <span style="background: #f0f0f0; padding: 10px 20px; border-radius: 20px;">⛷️ Skiers</span>
+                <span style="background: #f0f0f0; padding: 10px 20px; border-radius: 20px;">🎒 Adventurers</span>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 SmartAIForge SL. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-of-use.html">Terms of Use</a>
+                <a href="mailto:smartaiforge@gmail.com">Contact Support</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
